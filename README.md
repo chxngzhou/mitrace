@@ -15,7 +15,6 @@ The code runs on CPU.
 ## Usage
 
 ```bash
-unzip data.zip
 bash run.sh
 ```
 
