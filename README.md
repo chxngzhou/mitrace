@@ -24,4 +24,10 @@ Notably, we found that replacing MiTrace's encoder with an untrained, randomly i
 
 We have also evaluated MiTrace for node-level and graph-level detection. Related code and results will be released alongside our future work.
 
-Code for evaluating the robustness of Mitrace against graph manipulation attacks will be released in December 2026.
+## Robustness to Graph Manipulation Attacks
+
+Following [ProvGuard](https://github.com/anyuan1999/ProvGuard), we evaluate MiTrace against three evasion attacks (GFPA, GSPA, and CGPA). Only the test graphs are perturbed.
+
+```bash
+python main_darpae3_gma.py --dataset cadets --attack_type GSPA --attack_ratio 0.2
+```
